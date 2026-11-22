@@ -1,0 +1,99 @@
+{
+  "file": "samples/phish_credential_harvest.eml",
+  "subject": "URGENT: Your account is suspended - verify immediately",
+  "display_name": "PayPal Security",
+  "from": "support@paypa1-secure-login.top",
+  "reply_to": "helpdesk@mailbox-collect.xyz",
+  "return_path": "bounce@mailer-77.example.net",
+  "auth": {
+    "spf": "fail",
+    "dkim": "none",
+    "dmarc": "fail"
+  },
+  "received_public_ips": [],
+  "score": 100,
+  "verdict": "HIGH",
+  "findings": [
+    {
+      "points": 25,
+      "reason": "Link text shows 'www.paypal.com' but points to paypa1-secure-login.top.",
+      "mitre": "T1566.002"
+    },
+    {
+      "points": 20,
+      "reason": "DMARC fail: message failed domain alignment policy.",
+      "mitre": "T1566"
+    },
+    {
+      "points": 20,
+      "reason": "Display-name spoofing: name mentions 'paypal' but sender domain is paypa1-secure-login.top.",
+      "mitre": "T1656"
+    },
+    {
+      "points": 20,
+      "reason": "URL uses a raw IP address (198.51.100.9).",
+      "mitre": "T1566.002"
+    },
+    {
+      "points": 15,
+      "reason": "SPF fail: sending server not authorized for the From domain.",
+      "mitre": "T1566"
+    },
+    {
+      "points": 15,
+      "reason": "Reply-To domain (mailbox-collect.xyz) differs from From domain (paypa1-secure-login.top).",
+      "mitre": "T1566"
+    },
+    {
+      "points": 15,
+      "reason": "Lookalike domain imitating 'paypal': paypa1-secure-login.top.",
+      "mitre": "T1566.002"
+    },
+    {
+      "points": 10,
+      "reason": "Return-Path domain (mailer-77.example.net) differs from From domain (paypa1-secure-login.top).",
+      "mitre": null
+    },
+    {
+      "points": 10,
+      "reason": "Urgency / pressure language: urgent, immediately, action required, verify your account, suspended.",
+      "mitre": "T1566"
+    },
+    {
+      "points": 10,
+      "reason": "Link uses a commonly abused TLD (.top): paypa1-secure-login.top.",
+      "mitre": "T1566.002"
+    },
+    {
+      "points": 5,
+      "reason": "Unencrypted HTTP link: paypa1-secure-login.top.",
+      "mitre": null
+    },
+    {
+      "points": 5,
+      "reason": "Unencrypted HTTP link: 198.51.100.9.",
+      "mitre": null
+    }
+  ],
+  "urls": [
+    {
+      "url": "http://paypa1-secure-login.top/verify",
+      "host": "paypa1-secure-login.top",
+      "text": "www.paypal.com/verify"
+    },
+    {
+      "url": "http://198.51.100.9/login",
+      "host": "198.51.100.9",
+      "text": ""
+    }
+  ],
+  "attachments": [],
+  "iocs": {
+    "domains": [
+      "198.51.100.9",
+      "paypa1-secure-login.top"
+    ],
+    "ips": [],
+    "hashes": []
+  }
+}

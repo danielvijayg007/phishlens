@@ -1,0 +1,24 @@
+From: Accounts Dept <billing@invoices-portal.click>
+To: victim@example.org
+Subject: Invoice 2026-1187 attached - final notice
+Received: from relay.example ([192.0.2.77]) by mx.example.org; Tue, 3 Nov 2026
+ 10:00:00 +0000
+Authentication-Results: mx.example.org; spf=softfail; dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0479988702620591203=="
+
+--===============0479988702620591203==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please see the attached invoice. Immediate payment required, final notice.
+
+--===============0479988702620591203==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_2026-1187.pdf.exe"
+MIME-Version: 1.0
+
+SEFSTUxFU1MgRFVNTVkgVEVTVCBDT05URU5UIC0gTk9UIEFOIEVYRUNVVEFCTEU=
+
+--===============0479988702620591203==--

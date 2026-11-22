@@ -1,0 +1,10 @@
+From: Team Updates <updates@company.example>
+To: colleague@company.example
+Subject: Weekly team meeting notes
+Authentication-Results: mx.company.example; spf=pass; dkim=pass; dmarc=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi all, notes from today's meeting are on the shared drive: https://wiki.comp=
+any.example/notes
